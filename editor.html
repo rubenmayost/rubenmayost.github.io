@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#172d43">
+<title>Espace auteur — Ruben Mayost</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="editor.css">
+<script src="articles.js" defer></script><script src="editor.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html"><span class="monogram" aria-hidden="true">RM</span><span class="wordmark">Ruben Mayost<span>Publications &amp; analyses</span></span></a><a href="index.html" class="button outline">Retour au site</a></div></header>
+<main class="shell editor-main">
+  <div class="section-top"><div><p class="eyebrow accent">Gestion du portfolio</p><h1>Espace auteur</h1></div><button id="new" class="button primary" type="button">Nouvel article</button></div>
+  <div class="editor-info"><h2>Publier sans coder</h2><p>Ajoutez ou modifiez vos articles ici, puis téléchargez le fichier mis à jour. Pour rendre les changements visibles par tous, remplacez <strong>articles.js</strong> dans votre dépôt GitHub. Les modifications de cet éditeur restent locales tant que vous n'avez pas fait ce remplacement.</p><div class="editor-actions"><button class="button primary" id="export" type="button">Télécharger articles.js</button><button class="button outline" id="import-button" type="button">Importer un fichier</button><input id="import" type="file" accept=".js,.json" hidden><a id="github-upload" class="button outline" href="https://github.com/" target="_blank" rel="noopener noreferrer">Ouvrir GitHub</a></div><p id="draft-status" class="draft-status" aria-live="polite"></p><button id="restore" class="text-btn" type="button" hidden>Reprendre le brouillon local</button></div>
+  <div class="edit-layout">
+    <aside class="article-sidebar"><h2>Mes articles <span id="editor-count"></span></h2><div id="editor-list"></div></aside>
+    <section class="form-panel"><h2 id="form-title">Nouvel article</h2><p class="muted">Les champs marqués d’un astérisque sont obligatoires.</p>
+    <form id="article-form">
+      <label>Titre *<input name="title" required maxlength="250" placeholder="Titre de votre publication"></label>
+      <div class="form-row"><label>Thématique *<select name="category" required><option>Droit public</option><option>Affaires européennes</option><option>Politique</option><option>Géopolitique</option></select></label><label>Type de publication<select name="format"><option>Analyse</option><option>Synthèse</option><option>Article</option><option>Tribune</option><option>Entretien</option><option>Note juridique</option><option>Autre</option></select></label></div>
+      <div class="form-row"><label>Média ou revue<input name="source" placeholder="Ex. La Revue Demos" maxlength="120"></label><label>Date de publication *<input name="date" type="date" required></label></div>
+      <label class="checkbox-label"><input name="monthOnly" type="checkbox"> Afficher uniquement le mois et l’année</label>
+      <label>Résumé *<textarea name="summary" required rows="4" maxlength="700" placeholder="Quelques phrases pour présenter votre article"></textarea></label>
+      <label>Lien vers la publication<input name="url" type="url" placeholder="https://…" maxlength="1200"></label>
+      <label>Texte intégral (facultatif)<textarea name="body" rows="9" placeholder="Collez votre texte ici si vous détenez les droits de republication. Séparez les paragraphes par une ligne vide."></textarea></label>
+      <p class="muted form-help">Vous pouvez publier une notice avec le lien vers le média d’origine, ou afficher votre propre texte intégral. Ne collez pas de texte dont vous n’avez pas les droits de republication.</p>
+      <div class="form-actions"><button class="button primary" type="submit">Enregistrer l’article</button><button id="cancel" class="button outline" type="button">Annuler</button></div>
+      <p id="form-feedback" role="status" class="form-feedback"></p>
+    </form></section>
+  </div>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><span>Ruben Mayost</span><a href="index.html">Voir le portfolio</a></div></footer>
+</body></html>

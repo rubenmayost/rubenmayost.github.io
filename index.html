@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Publications et analyses de Ruben Mayost en droit public, affaires européennes et relations internationales.">
+<meta name="theme-color" content="#172d43">
+<title>Ruben Mayost — Publications</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="articles.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#publications">Aller aux publications</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="#" aria-label="Ruben Mayost, accueil"><span class="monogram" aria-hidden="true">RM</span><span class="wordmark">Ruben Mayost<span>Publications &amp; analyses</span></span></a>
+    <nav aria-label="Navigation principale"><a href="#publications">Publications</a><a href="#a-propos">À propos</a><a class="nav-contact" href="#contact">Contact</a></nav>
+  </div>
+</header>
+<main>
+<section class="hero shell" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="short-rule"></span> Portfolio éditorial</p>
+    <h1 id="hero-title">Le droit,<br>l’Europe et<br><em>le monde.</em></h1>
+    <p class="lede">Publications et réflexions sur le droit public, les affaires européennes et les relations internationales.</p>
+    <p class="authorline"><span class="author-rule"></span> Ruben Mayost<span class="separator">·</span> Paris</p>
+    <a class="button primary" href="#publications">Explorer les publications</a>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-photo"><img src="architecture.jpg" alt="Architecture institutionnelle européenne avec un drapeau de l’Union européenne"></div>
+    <div class="hero-caption"><span>Institutions, droit &amp; affaires publiques</span><span>Illustration générée</span></div>
+  </div>
+</section>
+<section class="publications shell" id="publications" aria-labelledby="pub-heading">
+  <div class="section-top"><div><p class="eyebrow accent">Archives</p><h2 id="pub-heading">Publications</h2></div><p class="section-description">Retrouvez mes contributions, analyses et articles publiés.</p></div>
+  <div class="toolbar">
+    <div class="filters" role="group" aria-label="Filtrer par thématique">
+      <button class="filter active" data-category="Toutes" aria-pressed="true">Toutes</button>
+      <button class="filter" data-category="Droit public" aria-pressed="false">Droit public</button>
+      <button class="filter" data-category="Affaires européennes" aria-pressed="false">Affaires européennes</button>
+      <button class="filter" data-category="Politique" aria-pressed="false">Politique</button>
+      <button class="filter" data-category="Géopolitique" aria-pressed="false">Géopolitique</button>
+    </div>
+    <label class="search"><span aria-hidden="true" class="search-icon"></span><input id="search" type="search" placeholder="Rechercher un article" aria-label="Rechercher un article" autocomplete="off"></label>
+  </div>
+  <div class="results-bar"><span id="results-count" aria-live="polite"></span><label class="sort">Trier par <select id="sort"><option value="recent">Plus récents</option><option value="old">Plus anciens</option><option value="title">Titre (A-Z)</option></select></label></div>
+  <div id="article-list" class="article-list"></div>
+  <noscript><p>Activez JavaScript pour consulter les publications. Vous pouvez également retrouver mes articles sur <a href="https://www.larevuedemos.com/author/ruben-mayost/">La Revue Demos</a>.</p></noscript>
+</section>
+<section class="about" id="a-propos">
+  <div class="shell about-inner">
+    <div class="about-title"><p class="eyebrow light">À propos</p><h2>Ruben<br>Mayost</h2><p class="about-role">Droit &amp; science politique</p></div>
+    <div class="about-body"><p>Étudiant en troisième année de licence de droit et science politique à l’Institut Catholique de Paris, je m’oriente vers le droit public et le droit européen.</p><p>Ce site rassemble mes publications consacrées aux institutions, à la construction européenne et aux grands enjeux géopolitiques. Il reflète mon intérêt pour les interactions entre le droit et les décisions publiques.</p><div class="about-links"><a href="https://fr.linkedin.com/in/ruben-mayost-03baaa327" target="_blank" rel="noopener noreferrer">Profil LinkedIn</a><a href="https://www.larevuedemos.com/author/ruben-mayost/" target="_blank" rel="noopener noreferrer">Page auteur · Demos</a></div></div>
+  </div>
+</section>
+<section class="contact shell" id="contact"><div><p class="eyebrow accent">Contact</p><h2>Échanger.</h2><p>Pour toute collaboration éditoriale ou discussion professionnelle, retrouvez-moi sur LinkedIn.</p></div><a class="button outline" href="https://fr.linkedin.com/in/ruben-mayost-03baaa327" target="_blank" rel="noopener noreferrer">Me contacter sur LinkedIn</a></section>
+</main>
+<footer class="site-footer"><div class="shell footer-inner"><span>© <span id="year">2026</span> Ruben Mayost</span><span>Portfolio personnel</span><a href="editor.html">Espace auteur</a></div></footer>
+<dialog id="article-dialog" aria-labelledby="dialog-title">
+  <div class="dialog-inner"><button type="button" class="close-button" id="close-article" aria-label="Fermer">×</button><div id="dialog-content"></div></div>
+</dialog>
+</body>
+</html>
