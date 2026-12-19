@@ -1,5 +1,18 @@
 window.ARTICLES = [
   {
+    "id": "starlink-autonomie-militaire-europe",
+    "title": "Face à Starlink, l’Europe peut-elle garantir son autonomie militaire ?",
+    "category": "Géopolitique",
+    "source": "La Revue Demos",
+    "date": "2026-11-29",
+    "precision": "jour",
+    "format": "Décryptage",
+    "summary": "Un décryptage consacré à la dépendance de l’Europe à l’égard des communications satellitaires et aux enjeux de son autonomie militaire face à Starlink.",
+    "url": "https://www.instagram.com/p/DgVO9PEADiZ/?img_index=1",
+    "linkLabel": "Lire le décryptage sur Instagram",
+    "body": ""
+  },
+  {
     "id": "budget-europeen-2028-2034",
     "title": "Budget européen 2028-2034 : que prévoit Bruxelles et pourquoi fait-il débat ?",
     "category": "Affaires européennes",
@@ -27,15 +40,15 @@ window.ARTICLES = [
   },
   {
     "id": "europa-power-conference",
-    "title": "Pourquoi l’Europa Power Conference maintenant ?",
+    "title": "L’Europe face aux crises : transformer ses atouts en puissance",
     "category": "Géopolitique",
     "source": "EuropaNova",
     "date": "2026-09-01",
     "precision": "mois",
     "format": "Analyse",
-    "summary": "Une contribution à la newsletter de septembre 2026 consacrée à l’Europa Power Conference, autour de la capacité d’action et de la souveraineté de l’Europe.",
-    "url": "https://fr.linkedin.com/posts/europapowerinitiative_europanova-newsletter-septembre-2026-activity-7509545272105070592-FLxs",
-    "linkLabel": "Voir la présentation de la newsletter",
+    "summary": "Face aux bouleversements géopolitiques, économiques et environnementaux, cette contribution examine les leviers stratégiques dont dispose l’Europe pour affirmer sa puissance et renforcer sa capacité d’action.",
+    "url": "https://rubenmayost.github.io/europanova.pdf",
+    "linkLabel": "Lire l’article (PDF)",
     "body": ""
   }
 ];
