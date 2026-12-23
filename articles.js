@@ -1,5 +1,18 @@
 window.ARTICLES = [
   {
+    "id": "nos-aines-face-au-monde",
+    "title": "Nos aînés face au monde qui les entoure",
+    "category": "Droit public",
+    "source": "Publication indépendante",
+    "date": "2026-12-23",
+    "precision": "jour",
+    "format": "Analyse",
+    "summary": "Une analyse de l’effectivité des droits des personnes âgées, des discriminations liées à l’âge et des enjeux d’une future convention des Nations unies, au regard des protections existantes en France et en Europe.",
+    "url": "https://rubenmayost.github.io/nos-aines.pdf",
+    "linkLabel": "Lire l’article (PDF)",
+    "body": ""
+  },
+  {
     "id": "starlink-autonomie-militaire-europe",
     "title": "Face à Starlink, l’Europe peut-elle garantir son autonomie militaire ?",
     "category": "Géopolitique",
